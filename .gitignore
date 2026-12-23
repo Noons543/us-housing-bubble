@@ -1,0 +1,8 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+daten_roh/*
+!daten_roh/B25128_eigentuemer_einzug.csv
+!daten_roh/B25007_2019_staaten.csv
