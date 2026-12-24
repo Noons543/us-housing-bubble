@@ -1,4 +1,4 @@
-# Erzeugt die vier Bilder fuer die README (englische Beschriftung).
+# Erzeugt die fuenf Bilder fuer die README (englische Beschriftung).
 # Rechnet genauso wie die Skripte 02, 13, 17 und "vergleich in CA".
 library(ggplot2)
 dir.create("bilder", showWarnings = FALSE)
@@ -81,3 +81,25 @@ ggplot(bild4, aes(x = jahre, y = preis, colour = krise)) +
 speichern("4_california")
 
 round(cor(bild3$arbeitslos, bild3$preis), 2)
+
+# Bild 5: Hauspreise nach dem Hochpunkt in fuenf Laendern
+library(readxl)
+laender <- as.data.frame(read_excel("daten_roh/hp2602.xlsx", sheet = "RHPI"))
+laender <- laender[!is.na(laender[, 2]), 1:27]
+zeit    <- 1975 + (0:(nrow(laender) - 1)) / 4
+
+bild5 <- NULL
+for (land in c("US", "Germany", "Sweden", "New Zealand", "Canada")) {
+  preis <- laender[[land]][zeit >= 2019]
+  hoch  <- which.max(preis[1:16])
+  preis <- preis[hoch:length(preis)]
+  bild5 <- rbind(bild5, data.frame(land = land, jahre = (seq_along(preis) - 1) / 4,
+                                   preis = preis / preis[1] * 100))
+}
+
+ggplot(bild5, aes(x = jahre, y = preis, colour = land)) +
+  geom_line(linewidth = 1) +
+  geom_hline(yintercept = 100, linetype = "dashed") +
+  labs(title = "House prices after the 2021/22 peak, adjusted for inflation",
+       x = "Years after the peak", y = "Peak = 100", colour = NULL)
+speichern("5_countries")
