@@ -1,6 +1,7 @@
 # Why don't US house prices fall?
 
-An R project on the US housing market from 2007 to 2026. Mortgage rates have more than doubled since 2021 and buying a home is about as hard as in 2007. Still, prices have not crashed. I tested ten possible explanations with public data.
+An R project on the US housing market from 2007 to 2026 because I was bored:
+Mortgage rates have more than doubled since 2021 and buying a home is about as hard as in 2007. Still, prices have not crashed. I tested ten possible explanations with public data.
 
 **Short answer:** Prices hold because very few owners are *forced* to sell. High rates mainly hurt new buyers. Most owners have a cheap old mortgage, owe far less than their home is worth, and can simply wait.
 
@@ -121,4 +122,4 @@ Some scripts build on earlier ones: run `03` before `04`; `10`, `11` and `13` be
 - [Realtor.com Investor Report 2025](https://finviz.com/news/77098/investor-selling-reaches-a-record-high-as-market-dynamics-shift-according-to-realtorcom-report): investor share by state
 - [International House Price Database, Dallas Fed](https://www.dallasfed.org/research/international/houseprice): second price index
 
-This project is for learning and is not financial advice.
+This project is for curiosity and learning and is not financial advice.
