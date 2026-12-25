@@ -19,16 +19,16 @@ preise$datum <- as.Date(preise$observation_date)
 preise <- subset(preise, datum >= "2007-01-01")
 real <- preise$CSUSHPISA / preise$CPIAUCSL
 bild1 <- rbind(
-  data.frame(datum = preise$datum, wert = preise$CSUSHPISA / preise$CSUSHPISA[1] * 100,
+  data.frame(datum = preise$datum, wert = (preise$CSUSHPISA / preise$CSUSHPISA[1] - 1) * 100,
              art = "nominal"),
-  data.frame(datum = preise$datum, wert = real / real[1] * 100,
+  data.frame(datum = preise$datum, wert = (real / real[1] - 1) * 100,
              art = "adjusted for inflation"))
 
 ggplot(bild1, aes(x = datum, y = wert, colour = art)) +
   geom_line(linewidth = 1) +
-  geom_hline(yintercept = 100, linetype = "dashed") +
-  labs(title = "US house prices since 2007", x = NULL,
-       y = "January 2007 = 100", colour = NULL)
+  geom_hline(yintercept = 0, linetype = "dashed") +
+  labs(title = "US house prices since 2007", x = "Year",
+       y = "Change since January 2007 (%)", colour = NULL)
 speichern("1_house_prices")
 
 # Bild 2: Monatsrate im Verhaeltnis zum Lohn
@@ -36,13 +36,13 @@ jahre <- as.character(2005:2026)
 preis <- jahr_mittel("CSUSHPISA")[jahre] / jahr_mittel("CPIAUCSL")[jahre]
 zins  <- jahr_mittel("MORTGAGE30US")[jahre] / 100 / 12
 last  <- preis * zins / (1 - (1 + zins)^-360) / jahr_mittel("LES1252881600Q")[jahre]
-bild2 <- data.frame(jahr = 2005:2026, last = as.numeric(last / last["2007"] * 100))
+bild2 <- data.frame(jahr = 2005:2026, last = as.numeric((last / last["2007"] - 1) * 100))
 
 ggplot(bild2, aes(x = jahr, y = last)) +
   geom_line(linewidth = 1, colour = "steelblue") +
-  geom_hline(yintercept = 100, linetype = "dashed") +
-  labs(title = "Mortgage payment on a new purchase, relative to wages", x = NULL,
-       y = "2007 = 100 (higher = less affordable)")
+  geom_hline(yintercept = 0, linetype = "dashed") +
+  labs(title = "Mortgage payment on a new purchase, relative to wages", x = "Year",
+       y = "Change since 2007 (%)")
 speichern("2_affordability")
 
 # Bild 3: Arbeitslosigkeit und Preise in den Staaten, 2007 bis 2012
@@ -60,7 +60,7 @@ ggplot(bild3, aes(x = arbeitslos, y = preis)) +
   geom_text(aes(label = staat), size = 3) +
   labs(title = "Financial crisis: more job losses, larger price declines",
        x = "Rise in unemployment rate, 2007 to 2010 (percentage points)",
-       y = "House prices, 2007 to 2012 (%)")
+       y = "Change in house prices, 2007 to 2012 (%)")
 speichern("3_unemployment_states")
 
 # Bild 4: Kalifornien in drei Krisen
@@ -95,14 +95,15 @@ for (land in c("US", "Germany", "Sweden", "New Zealand", "Canada")) {
   hoch  <- which.max(preis[1:16])
   preis <- preis[hoch:length(preis)]
   bild5 <- rbind(bild5, data.frame(land = land, jahre = (seq_along(preis) - 1) / 4,
-                                   preis = preis / preis[1] * 100))
+                                   preis = (preis / preis[1] - 1) * 100))
 }
 
 ggplot(bild5, aes(x = jahre, y = preis, colour = land)) +
   geom_line(linewidth = 1) +
-  geom_hline(yintercept = 100, linetype = "dashed") +
+  geom_hline(yintercept = 0, linetype = "dashed") +
   labs(title = "House prices after the 2021/22 peak, adjusted for inflation",
-       x = "Years after the peak", y = "Peak = 100", colour = NULL)
+       x = "Years after the peak", y = "Change in house prices since the peak (%)",
+       colour = NULL)
 speichern("5_countries")
 
 # Bild 6: Woher kam das Geld der Baufirmen in China? (Zahlen wie in Skript 29)
@@ -116,7 +117,7 @@ geld <- data.frame(
 ggplot(geld, aes(x = factor(jahr), y = yuan, fill = quelle)) +
   geom_col(position = "dodge") +
   labs(title = "Where China's property developers got their money",
-       x = NULL, y = "Trillion yuan", fill = NULL)
+       x = "Year", y = "Trillion yuan", fill = NULL)
 speichern("6_china_developers")
 
 # Bild 7: Bay Area seit dem Hochpunkt, ohne und mit Inflation (wie Skript 31)
@@ -126,13 +127,13 @@ bucht <- subset(bucht, observation_date >= "2022-05-01" & !is.na(CPIAUCSL))
 real  <- bucht$SFXRSA / bucht$CPIAUCSL
 bild7 <- rbind(
   data.frame(datum = as.Date(bucht$observation_date), art = "nominal",
-             wert = bucht$SFXRSA / bucht$SFXRSA[1] * 100),
+             wert = (bucht$SFXRSA / bucht$SFXRSA[1] - 1) * 100),
   data.frame(datum = as.Date(bucht$observation_date), art = "adjusted for inflation",
-             wert = real / real[1] * 100))
+             wert = (real / real[1] - 1) * 100))
 
 ggplot(bild7, aes(x = datum, y = wert, colour = art)) +
   geom_line(linewidth = 1) +
-  geom_hline(yintercept = 90, linetype = "dashed") +
+  geom_hline(yintercept = -10, linetype = "dashed") +
   labs(title = "San Francisco Bay Area: house prices since the peak in May 2022",
-       x = NULL, y = "May 2022 = 100", colour = NULL)
+       x = "Year", y = "Change since May 2022 (%)", colour = NULL)
 speichern("7_bay_area")
