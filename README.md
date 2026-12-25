@@ -90,7 +90,7 @@ Each line starts in the last year before unemployment rose sharply (1990, 2006 o
 
 - **From 1990:** a long job crisis. Prices fell slowly, by about 12% in six years.
 - **From 2006:** a long job crisis plus very high debt. Prices fell by about 40% in five years.
-- **From 2019 (Covid):** unemployment jumped but recovered quickly. Aid payments, paused mortgages and low rates helped owners, and few homes were for sale. Prices rose.
+- **From 2019 (Covid):** unemployment jumped but recovered quickly. Aid payments, paused mortgages and low rates helped owners, and few homes were for sale. Prices rose by about 47% in six years.
 
 These California figures are not adjusted for inflation.
 
@@ -98,7 +98,7 @@ The unemployment rate alone does not explain the price path:
 
 - **From 1990:** unemployment was close to 10% after three years, but prices had only fallen about 5%.
 - **From 2006:** prices had already fallen about 24% when unemployment was only 7%.
-- **From 2019:** unemployment was 10% in the first year, and prices still rose.
+- **From 2019:** unemployment was 10% in the first year, and prices still rose by about 4% that year.
 
 To test this for all states, I looked at every case since 1980 in which a state's unemployment rate rose by at least two percentage points within two years. A big boom means that prices had risen by at least 25% in the five years before. A crash means that they fell by at least 10% in the five years after. Both are adjusted for inflation:
 
