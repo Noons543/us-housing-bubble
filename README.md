@@ -47,6 +47,8 @@ The chart compares the monthly payment on a newly bought home with the median fu
 
 So wages did not collapse. Prices and mortgage rates ran away from them. This pressure hits new buyers, not owners who locked in a low rate.
 
+<p align="center"><img src="bilder/michael_jackson.gif" alt="Suspicious Michael Jackson" width="360"></p>
+
 ## The ten hypotheses
 
 | | Hypothesis | Result | Main evidence |
@@ -61,6 +63,8 @@ So wages did not collapse. Prices and mortgage rates ran away from them. This pr
 | H8 | Too few homes were built, so prices stay high | Partly supported | States that built less before 2020 had stronger price growth from 2023 to 2026 (r = -0.65 between construction and price growth), and the same pattern appears from 2007 to 2010 (r = -0.52). But states that built a lot also grew fast (r = 0.90 with population growth from 2014 to 2019), so I cannot separate the two effects. Only 1.2% of owner homes are empty and for sale (2008: 2.9%). |
 | H9 | Homes are so expensive that prices have to fall | Not supported so far | Relative to wages, the monthly payment on a new purchase was about 6% higher in 2026 (yearly average) than in 2007. At the mid-December 2026 mortgage rate of 7.15% it is about 13% higher. After 2007, real prices fell 29% in five years. Since 2022 they have barely moved. High costs keep buyers away, but they do not force owners to sell. |
 | H10 | Speculation drives prices | Partly supported | Flips made up [8.4% of sales in 2022](https://newslink.mba.org/servicing-newslink/2023/march/mba-servicing-newslink-tuesday-mar-28-2023/home-flipping-at-18-year-high-but-profits-drop-further/), about the same as [8.2% in 2005](https://www.npr.org/2018/04/17/601925433/a-decade-after-the-bubble-burst-house-flipping-is-on-the-rise). By [Q3 2026](https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/) the share was 6.5% and the typical gross return only 15.8%. |
+
+<p align="center"><img src="bilder/crying.gif" alt="Crying man" width="360"></p>
 
 ### Are owners turning into renters?
 
@@ -138,6 +142,8 @@ I then compared up to 14 countries whose boom ended in 2021 or later. None of my
 **What this means for the US:** Job losses are not the only way prices can fall. In other countries they fell without them.
 
 **Be careful with these numbers:** There are only 10 to 14 countries. The mortgage terms are rough values from a [study](https://fnce.wharton.upenn.edu/wp-content/uploads/2025/08/LuLiu7_2025.pdf). The construction figures are [estimates based on OECD data](https://nomads.com/housing-affordability-vs-homes-built).
+
+<p align="center"><img src="bilder/china.gif" alt="Trump saying China" width="360"></p>
 
 ## China: a crash that started with the builders
 
