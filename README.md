@@ -1,6 +1,6 @@
 # Why don't US house prices fall?
 
-An R project on the US housing market from 2007 to 2026, because I was bored.
+An R project on the US housing market from 2007 to 2026, because I was curious and bored.
 
 Mortgage rates have more than doubled since 2021 and buying a home is about as hard as in 2007. Still, prices have not crashed. I tested ten possible explanations with public data, compared the US with other countries, and looked at the San Francisco Bay Area in more detail.
 
@@ -217,7 +217,7 @@ One protection is slowly fading. Loans below 4% fell from 65% of all mortgages i
 - The figures for China's developers show what happened, not what caused it.
 - Some figures were calculated outside the numbered scripts, for example H6. They do not have their own R script yet.
 
-## Run it yourself
+## Run it yourself, maybe I oversaw something? If so please contact me I would love to discuss it
 
 You need R and the packages `ggplot2` and `readxl`. Open `Property prices USA.Rproj` in RStudio and run the scripts in order.
 
