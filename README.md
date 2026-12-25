@@ -47,7 +47,7 @@ The chart compares the monthly payment on a newly bought home with the median fu
 
 So wages did not collapse. Prices and mortgage rates ran away from them. This pressure hits new buyers, not owners who locked in a low rate.
 
-<p align="center"><img src="bilder/michael_jackson.gif" alt="Suspicious Michael Jackson" width="360"></p>
+<p align="center"><img src="bilder/crying.gif" alt="Crying man" width="360"></p>
 
 ## The ten hypotheses
 
@@ -64,7 +64,7 @@ So wages did not collapse. Prices and mortgage rates ran away from them. This pr
 | H9 | Homes are so expensive that prices have to fall | Not supported so far | Relative to wages, the monthly payment on a new purchase was about 6% higher in 2026 (yearly average) than in 2007. At the mid-December 2026 mortgage rate of 7.15% it is about 13% higher. After 2007, real prices fell 29% in five years. Since 2022 they have barely moved. High costs keep buyers away, but they do not force owners to sell. |
 | H10 | Speculation drives prices | Partly supported | Flips made up [8.4% of sales in 2022](https://newslink.mba.org/servicing-newslink/2023/march/mba-servicing-newslink-tuesday-mar-28-2023/home-flipping-at-18-year-high-but-profits-drop-further/), about the same as [8.2% in 2005](https://www.npr.org/2018/04/17/601925433/a-decade-after-the-bubble-burst-house-flipping-is-on-the-rise). By [Q3 2026](https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/) the share was 6.5% and the typical gross return only 15.8%. |
 
-<p align="center"><img src="bilder/crying.gif" alt="Crying man" width="360"></p>
+<p align="center"><img src="bilder/michael_jackson.gif" alt="Suspicious Michael Jackson" width="360"></p>
 
 ### Are owners turning into renters?
 
