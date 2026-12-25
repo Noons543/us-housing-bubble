@@ -141,7 +141,6 @@ I then compared up to 14 countries whose boom ended in 2021 or later. None of my
 
 **What this means for the US:** Job losses are not the only way prices can fall. In other countries they fell without them.
 
-**Be careful with these numbers:** There are only 10 to 14 countries. The mortgage terms are rough values from a [study](https://fnce.wharton.upenn.edu/wp-content/uploads/2025/08/LuLiu7_2025.pdf). The construction figures are [estimates based on OECD data](https://nomads.com/housing-affordability-vs-homes-built).
 
 <p align="center"><img src="bilder/china.gif" alt="Trump saying China" width="360"></p>
 
