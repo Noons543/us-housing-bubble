@@ -82,7 +82,7 @@ There have always been more owners than renters, so the totals say little about 
 
 From 2007 to 2012, prices fell most in the states where unemployment rose most (r = -0.78). Someone who loses their income may have to sell quickly. Someone who keeps it can wait for a better price.
 
-**But job losses alone are not enough. California shows this well:**
+### But job losses alone are not enough. California shows this well:
 
 ![California after three downturns](bilder/4_california.png)
 
