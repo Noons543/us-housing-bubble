@@ -67,17 +67,18 @@ speichern("3_unemployment_states")
 ca <- jahr_mittel("staaten/CASTHPI")
 verlauf <- function(start, name) {
   werte <- ca[as.character(start:(start + 6))]
-  data.frame(krise = name, jahre = 0:6, preis = as.numeric(werte / werte[1] * 100))
+  data.frame(krise = name, jahre = 0:6, preis = as.numeric((werte / werte[1] - 1) * 100))
 }
 bild4 <- rbind(verlauf(1990, "from 1990"), verlauf(2006, "from 2006"),
                verlauf(2019, "from 2019 (Covid)"))
 
 ggplot(bild4, aes(x = jahre, y = preis, colour = krise)) +
   geom_line(linewidth = 1) +
-  geom_hline(yintercept = 100, linetype = "dashed") +
+  geom_hline(yintercept = 0, linetype = "dashed") +
   scale_x_continuous(breaks = 0:6) +
   labs(title = "California: house prices after the start of three downturns",
-       x = "Years after start", y = "Start = 100 (nominal)", colour = NULL)
+       x = "Years since the downturn began",
+       y = "Change in house prices since then (%)", colour = NULL)
 speichern("4_california")
 
 round(cor(bild3$arbeitslos, bild3$preis), 2)
