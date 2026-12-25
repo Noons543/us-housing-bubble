@@ -86,6 +86,8 @@ From 2007 to 2012, prices fell most in the states where unemployment rose most (
 
 ![California after three downturns](bilder/4_california.png)
 
+Each line starts in the last year before unemployment rose sharply (1990, 2006 or 2019, yearly averages). The years after that are calendar years, not the length of the crisis. The lower panel shows how long unemployment stayed high.
+
 - **From 1990:** a long job crisis. Prices fell slowly, by about 12% in six years.
 - **From 2006:** a long job crisis plus very high debt. Prices fell by about 40% in five years.
 - **From 2019 (Covid):** unemployment jumped but recovered quickly. Aid payments, paused mortgages and low rates helped owners, and few homes were for sale. Prices rose.

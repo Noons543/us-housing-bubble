@@ -72,14 +72,30 @@ verlauf <- function(start, name) {
 bild4 <- rbind(verlauf(1990, "from 1990"), verlauf(2006, "from 2006"),
                verlauf(2019, "from 2019 (Covid)"))
 
-ggplot(bild4, aes(x = jahre, y = preis, colour = krise)) +
+# Darunter: die Arbeitslosenquote in denselben Jahren
+quote <- jahr_mittel("staaten/CAUR")
+quote_verlauf <- function(start, name) {
+  data.frame(krise = name, jahre = 0:6,
+             preis = as.numeric(quote[as.character(start:(start + 6))]))
+}
+oben  <- "Change in house prices\nsince the start year (%)"
+unten <- "Unemployment rate (%)"
+beide <- rbind(
+  cbind(bild4, feld = oben),
+  cbind(rbind(quote_verlauf(1990, "from 1990"), quote_verlauf(2006, "from 2006"),
+              quote_verlauf(2019, "from 2019 (Covid)")), feld = unten))
+beide$feld <- factor(beide$feld, levels = c(oben, unten))
+
+ggplot(beide, aes(x = jahre, y = preis, colour = krise)) +
   geom_line(linewidth = 1) +
-  geom_hline(yintercept = 0, linetype = "dashed") +
+  geom_hline(data = data.frame(feld = factor(oben, levels = c(oben, unten))),
+             aes(yintercept = 0), linetype = "dashed") +
+  facet_wrap(~ feld, ncol = 1, scales = "free_y", strip.position = "left") +
   scale_x_continuous(breaks = 0:6) +
-  labs(title = "California: house prices after the start of three downturns",
-       x = "Years since the downturn began",
-       y = "Change in house prices since then (%)", colour = NULL)
-speichern("4_california")
+  labs(title = "California: house prices and unemployment in three downturns",
+       x = "Years after the start year (1990, 2006 or 2019)", y = NULL, colour = NULL) +
+  theme(strip.placement = "outside")
+ggsave("bilder/4_california.png", width = 8, height = 7, dpi = 150, bg = "white")
 
 round(cor(bild3$arbeitslos, bild3$preis), 2)
 
