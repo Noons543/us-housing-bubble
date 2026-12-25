@@ -86,7 +86,8 @@ ggplot(bild4, aes(x = jahre, y = preis, colour = krise)) +
             colour = "black", size = 3.2, vjust = -0.6) +
   facet_wrap(~ krise) +
   scale_x_continuous(breaks = 0:6, expand = expansion(add = 0.9)) +
-  scale_y_continuous(expand = expansion(mult = c(0.05, 0.1))) +
+  scale_y_continuous(breaks = seq(-40, 50, 10),
+                     expand = expansion(mult = c(0.05, 0.1))) +
   labs(title = "California: house prices in three downturns",
        subtitle = "Numbers on the points: unemployment rate in that year",
        x = "Years after the start year",
