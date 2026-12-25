@@ -52,8 +52,8 @@ So wages did not collapse. Prices and mortgage rates ran away from them. This pr
 | | Hypothesis | Result | Main evidence |
 |---|---|---|---|
 | H1 | Older owners hold on to their homes and keep prices high | Not supported | People aged 55+ hold 62% of real estate wealth (2007: 48%). But states with more older owners have neither fewer new listings (r = -0.01) nor stronger price growth (r = -0.06). |
-| H2 | Investors turn owners into renters | Not supported nationally | From 2019 to 2025 the US gained 8.8 million owner households and 2.5 million renter households. |
-| H3 | Investors trade homes among themselves and shrink supply | Not supported nationally | Same evidence as H2. Local effects are possible. |
+| H2 | Investors turn owners into renters | Not supported since 2019 | If this were true, renters would grow faster than owners. From 2019 to 2025 it was the other way round: owner households grew by 9% and renter households by 6%, so the share of renters fell from 35.4% to 34.7%. From 2007 to 2016 it did look like H2 ([details below](#are-owners-turning-into-renters)). |
+| H3 | Investors trade homes among themselves and shrink supply | Not supported nationally | Owner households grew by 9% from 2019 to 2025, so investors did not keep homes away from owners on a national scale. Local effects are possible. |
 | H4 | Owners stay because of their cheap old mortgage (lock-in) | Partly supported | States with more loans below 4% lost more new listings (r = -0.33). The link disappears once other factors are included. |
 | H5 | There are hardly any forced sales | **Supported** | 1.8% of mortgages at banks are delinquent (2010: 11.5%). Only 0.3% of mortgages are larger than the home's value (early 2013: 11.3%). |
 | H6 | Investors drive up rents | Not supported at state level | Investor share and rent growth are unrelated (r = 0.06). Population growth fits much better (r = 0.73). |
@@ -61,6 +61,20 @@ So wages did not collapse. Prices and mortgage rates ran away from them. This pr
 | H8 | Too few homes were built, so prices stay high | Partly supported | States that built less before 2020 had stronger price growth from 2023 to 2026 (r = -0.65 between construction and price growth), and the same pattern appears from 2007 to 2010 (r = -0.52). But states that built a lot also grew fast (r = 0.90 with population growth from 2014 to 2019), so I cannot separate the two effects. Only 1.2% of owner homes are empty and for sale (2008: 2.9%). |
 | H9 | Homes are so expensive that prices have to fall | Not supported so far | Relative to wages, the monthly payment on a new purchase was about 6% higher in 2026 (yearly average) than in 2007. At the mid-December 2026 mortgage rate of 7.15% it is about 13% higher. After 2007, real prices fell 29% in five years. Since 2022 they have barely moved. High costs keep buyers away, but they do not force owners to sell. |
 | H10 | Speculation drives prices | Partly supported | Flips made up [8.4% of sales in 2022](https://newslink.mba.org/servicing-newslink/2023/march/mba-servicing-newslink-tuesday-mar-28-2023/home-flipping-at-18-year-high-but-profits-drop-further/), about the same as [8.2% in 2005](https://www.npr.org/2018/04/17/601925433/a-decade-after-the-bubble-burst-house-flipping-is-on-the-rise). By [Q3 2026](https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/) the share was 6.5% and the typical gross return only 15.8%. |
+
+### Are owners turning into renters?
+
+There have always been more owners than renters, so the totals say little about H2. What matters is which group grows faster:
+
+| | Owner households | Renter households | Share of renters at the end |
+|---|---|---|---|
+| 2007 to 2016 | -0.4 million (-1%) | +8.0 million (+23%) | 36.6% (2007: 31.9%) |
+| 2016 to 2019 | +3.9 million (+5%) | about 0 | 35.4% |
+| 2019 to 2025 | +7.5 million (+9%) | +2.6 million (+6%) | 34.7% |
+
+**After the last bubble burst, the US really did shift towards renting.** All the growth in households came from renters. But this was also the time of mass foreclosures, so the numbers do not show that investors were the cause.
+
+**Since 2016, the shift has partly reversed.** Renters are still a larger share than in 2007, but that share has been falling. So H2 cannot explain why prices have stayed high since 2022. These are national totals, and single cities can look different.
 
 ## When does a job crisis become a price crash?
 
@@ -209,7 +223,7 @@ Two small tables that I compiled from data.census.gov are included in `daten_roh
 | `07`, `08`, `15` | Older owners (H1) |
 | `09`, `10`, `billige Kredite` | Cheap old mortgages (H4) |
 | `11`, `14` | Construction (H8) and all factors together |
-| `12` | Owners and renters (H2, H3) |
+| `12` | Owners and renters, number and share (H2, H3) |
 | `13` | Unemployment and prices (H5) |
 | `16` | Price cuts (H7) |
 | `17` | Affordability (H9) |
@@ -231,6 +245,7 @@ Some scripts build on earlier ones: run `03` before `04`; `10`, `11` and `13` be
 - [FRED, Federal Reserve Bank of St. Louis](https://fred.stlouisfed.org/): prices, mortgage rates, wages, unemployment, listings, building permits
 - [National Mortgage Database, FHFA](https://www.fhfa.gov/data/nmdb): mortgage rates, loan-to-value, late payments
 - [Distributional Financial Accounts, Federal Reserve](https://www.federalreserve.gov/releases/z1/dataviz/dfa/): real estate wealth by age
+- [Housing Vacancy Survey, US Census Bureau](https://www.census.gov/housing/hvs/), via FRED: number of owner and renter households
 - [American Community Survey, US Census Bureau](https://data.census.gov/): owners, renters and rents (tables B25007, B25128, B25064)
 - [Realtor.com Investor Report 2025](https://finviz.com/news/77098/investor-selling-reaches-a-record-high-as-market-dynamics-shift-according-to-realtorcom-report): investor share by state
 - [International House Price Database, Dallas Fed](https://www.dallasfed.org/research/international/houseprice): second price index and 26 countries
