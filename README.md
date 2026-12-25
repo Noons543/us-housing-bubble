@@ -94,6 +94,12 @@ Each line starts in the last year before unemployment rose sharply (1990, 2006 o
 
 These California figures are not adjusted for inflation.
 
+The unemployment rate alone does not explain the price path:
+
+- **From 1990:** unemployment was close to 10% after three years, but prices had only fallen about 5%.
+- **From 2006:** prices had already fallen about 24% when unemployment was only 7%.
+- **From 2019:** unemployment was 10% in the first year, and prices still rose.
+
 To test this for all states, I looked at every case since 1980 in which a state's unemployment rate rose by at least two percentage points within two years. A big boom means that prices had risen by at least 25% in the five years before. A crash means that they fell by at least 10% in the five years after. Both are adjusted for inflation:
 
 | Job crisis | Crashes after a big boom | Crashes without a big boom |
