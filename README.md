@@ -19,11 +19,15 @@ Mortgage rates have more than doubled since 2021 and buying a home is about as h
 
 ![US house prices since 2007](bilder/1_house_prices.png)
 
-- Since January 2007, prices are up 81% in dollars, but only about 10% after inflation.
-- Wages grew almost exactly as much. From early 2007 to the third quarter of 2026, the median full-time wage rose 80% in dollars and 10% after inflation (house prices: 81% and 11%). So compared with wages, homes cost about as much as in early 2007, close to the peak of the last bubble.
-- After inflation, prices rose 74% from February 2012 to May 2022.
-- Since that peak they have slipped by 4.4% after inflation. That is a slow decline, not a crash.
-- In November 2026, the median sale price fell 0.9% from a year earlier, the [first decline in more than three years](https://www.redfin.com/news/home-prices-sales-slip/) according to Redfin.
+Since January 2007, house prices are up 81% in dollars, but only about 10% after inflation. That small number hides a big fall and a big rise. After inflation, house prices:
+
+1. **fell 34%** from January 2007 to February 2012, when the last bubble burst
+2. **rose 74%** from February 2012 to May 2022
+3. **slipped 4.4%** since May 2022, which is a slow decline and not a crash
+
+**Wages ended up in almost the same place.** From early 2007 to the third quarter of 2026, the median full-time wage rose 80% in dollars and 10% after inflation. So compared with wages, homes cost about as much as in early 2007, close to the peak of the last bubble.
+
+In November 2026, the median sale price fell 0.9% from a year earlier, the [first decline in more than three years](https://www.redfin.com/news/home-prices-sales-slip/) according to Redfin.
 
 The small gap in the inflation-adjusted line is October 2025, for which no consumer price index is available.
 
