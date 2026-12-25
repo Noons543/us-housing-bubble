@@ -1,5 +1,5 @@
-# Erzeugt die fuenf Bilder fuer die README (englische Beschriftung).
-# Rechnet genauso wie die Skripte 02, 13, 17 und "vergleich in CA".
+# Erzeugt die sieben Bilder fuer die README (englische Beschriftung).
+# Rechnet genauso wie die Skripte 02, 13, 17, 29, 31 und "vergleich in CA".
 library(ggplot2)
 dir.create("bilder", showWarnings = FALSE)
 
@@ -103,3 +103,35 @@ ggplot(bild5, aes(x = jahre, y = preis, colour = land)) +
   labs(title = "House prices after the 2021/22 peak, adjusted for inflation",
        x = "Years after the peak", y = "Peak = 100", colour = NULL)
 speichern("5_countries")
+
+# Bild 6: Woher kam das Geld der Baufirmen in China? (Zahlen wie in Skript 29)
+geld <- data.frame(
+  jahr   = rep(2020:2025, 3),
+  quelle = rep(c("home buyers (deposits and mortgages)", "own funds", "bank loans"), each = 6),
+  yuan   = c(66547 + 29976, 73946 + 32388, 49289 + 23815, 43202 + 21489, 33571 + 15661, 28089 + 12852,
+             63377, 65428, 52940, 41989, 37746, 33149,
+             26676, 23296, 17388, 15595, 15217, 14094) / 10000)
+
+ggplot(geld, aes(x = factor(jahr), y = yuan, fill = quelle)) +
+  geom_col(position = "dodge") +
+  labs(title = "Where China's property developers got their money",
+       x = NULL, y = "Trillion yuan", fill = NULL)
+speichern("6_china_developers")
+
+# Bild 7: Bay Area seit dem Hochpunkt, ohne und mit Inflation (wie Skript 31)
+bucht <- merge(read.csv("daten_roh/SFXRSA.csv"), read.csv("daten_roh/CPIAUCSL.csv"),
+               by = "observation_date")
+bucht <- subset(bucht, observation_date >= "2022-05-01" & !is.na(CPIAUCSL))
+real  <- bucht$SFXRSA / bucht$CPIAUCSL
+bild7 <- rbind(
+  data.frame(datum = as.Date(bucht$observation_date), art = "nominal",
+             wert = bucht$SFXRSA / bucht$SFXRSA[1] * 100),
+  data.frame(datum = as.Date(bucht$observation_date), art = "adjusted for inflation",
+             wert = real / real[1] * 100))
+
+ggplot(bild7, aes(x = datum, y = wert, colour = art)) +
+  geom_line(linewidth = 1) +
+  geom_hline(yintercept = 90, linetype = "dashed") +
+  labs(title = "San Francisco Bay Area: house prices since the peak in May 2022",
+       x = NULL, y = "May 2022 = 100", colour = NULL)
+speichern("7_bay_area")
