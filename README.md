@@ -10,7 +10,7 @@ Mortgage rates have more than doubled since 2021 and buying a home is about as h
 
 1. **The usual warning signs do not predict a crash on their own.** Household debt rose before 24 of 27 crashes, but also before 14 of 15 booms that did *not* end in one.
 2. **It takes a combination.** Around 1990, a job crisis led to a crash only in states that had a big boom before. Around 2007, it hit almost every state.
-3. **Inflation hides declines.** In the Bay Area, prices are down 4% since 2022 on paper, but 17% after inflation.
+3. **Inflation hides declines.** In the Bay Area, prices are down 4% since 2022 before inflation, but 17% after inflation.
 4. **China's crash worked differently.** Its developers depended on a constant flow of money from new buyers.
 
 *Data as of December 2026. The code comments and chart labels in the scripts are in German.*
@@ -19,13 +19,15 @@ Mortgage rates have more than doubled since 2021 and buying a home is about as h
 
 ![US house prices since 2007](bilder/1_house_prices.png)
 
-Since January 2007, house prices are up 81% in dollars, but only about 10% after inflation. That small number hides a big fall and a big rise. After inflation, house prices:
+Since January 2007, house prices are up 81% before inflation, but only about 10% after inflation. That small number hides a big fall and a big rise. After inflation, house prices:
 
 1. **fell 34%** from January 2007 to February 2012, when the last bubble burst
 2. **rose 74%** from February 2012 to May 2022
 3. **slipped 4.4%** since May 2022, which is a slow decline and not a crash
 
-**Wages ended up in almost the same place.** From early 2007 to the third quarter of 2026, the median full-time wage rose 80% in dollars and 10% after inflation. So compared with wages, homes cost about as much as in early 2007, close to the peak of the last bubble.
+**Wages ended up in almost the same place.** From early 2007 to the third quarter of 2026, the median full-time wage rose 80% before inflation and 10% after inflation. So compared with wages, homes cost about as much as in early 2007, close to the peak of the last bubble.
+
+**What this means for the main question:** High prices alone do not cause a crash. Compared with wages, homes were about this expensive in early 2007 too, and then prices collapsed. This time they have not. What looks different is the owners, not the price: back then many had to sell, today hardly anyone does (see H5 below).
 
 In November 2026, the median sale price fell 0.9% from a year earlier, the [first decline in more than three years](https://www.redfin.com/news/home-prices-sales-slip/) according to Redfin.
 
@@ -35,11 +37,13 @@ The small gap in the inflation-adjusted line is October 2025, for which no consu
 
 ![Mortgage payment relative to wages](bilder/2_affordability.png)
 
-The chart compares the monthly payment on a newly bought home with the median full-time wage. From 2019 to 2026, after inflation:
+The chart compares the monthly payment on a newly bought home with the median full-time wage. From 2019 to 2026:
 
-- wages rose 4% (36% in dollars)
-- house prices rose 22% (59% in dollars)
-- the monthly payment on a new purchase rose 65%
+| | Before inflation | After inflation |
+|---|---|---|
+| Wages | +36% | +4% |
+| House prices | +59% | +22% |
+| Monthly payment on a new purchase | +115% | +65% |
 
 So wages did not collapse. Prices and mortgage rates ran away from them. This pressure hits new buyers, not owners who locked in a low rate.
 
@@ -86,7 +90,7 @@ To test this for all states, I looked at every case since 1980 in which a state'
 
 - **Around 1990,** only states with a big boom crashed.
 - **Around 2007,** almost all states crashed, with or without a boom. The likely reason is that lending collapsed across the whole country.
-- **Around 1980,** high inflation hid the declines. Prices rarely fell in dollars, but homes lost 14% of their real value on average.
+- **Around 1980,** high inflation hid the declines. Prices rarely fell before inflation, but homes lost 14% of their real value on average.
 
 **Today, one half of this combination is in place.** By 2022, 26 of 50 states had seen a big boom. The job crisis is missing: over the last two years, unemployment did not rise by more than 1.7 points in any state.
 
@@ -133,7 +137,7 @@ A bicycle only stays upright while it is moving. This model only worked while ne
 
 ![Bay Area house prices since the peak](bilder/7_bay_area.png)
 
-From May 2022 to September 2026, prices in the San Francisco metro area fell by 4% in dollars and by **17% after inflation**. For the US as a whole, the real decline is only 4%. By my own definition (at least 10% after a boom), the Bay Area has already had a crash. It is easy to miss because the price tags hardly changed.
+From May 2022 to September 2026, prices in the San Francisco metro area fell by 4% before inflation and by **17% after inflation**. For the US as a whole, the real decline is only 4%. By my own definition (at least 10% after a boom), the Bay Area has already had a crash. It is easy to miss because the price tags hardly changed.
 
 The region is also splitting. These are Redfin's [median sale prices](https://www.redfin.com/news/home-prices-sales-slip/) for November 2026, compared with a year earlier:
 
@@ -147,7 +151,7 @@ Redfin links the jump in San Francisco to wealth from the AI boom. Median prices
 
 ### Forecast for San Jose in 2027
 
-**My expectation: roughly flat in dollars, and slightly down after inflation.** Three things point in that direction:
+**My expectation: roughly flat before inflation, and slightly down after inflation.** Three things point in that direction:
 
 - **History.** In the FHFA index, San Jose prices fell 2.1% over the last year. After similar small declines (0% to 5%), the middle result for the following year was -0.5%. Half of the results were between -2.2% and +3.1%.
 - **Other forecasts.** Realtor.com expects [-1.2%](https://www.foxbusiness.com/economy/home-prices-expected-fall-11-major-markets-next-year), and Zillow expects [+1.3%](https://emoryfinancial.com/insights/2027-housing-market-forecasts-california-buyers-sellers).
