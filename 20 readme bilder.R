@@ -72,30 +72,27 @@ verlauf <- function(start, name) {
 bild4 <- rbind(verlauf(1990, "from 1990"), verlauf(2006, "from 2006"),
                verlauf(2019, "from 2019 (Covid)"))
 
-# Darunter: die Arbeitslosenquote in denselben Jahren
+# Die Arbeitslosenquote desselben Jahres steht als Zahl an jedem Punkt
 quote <- jahr_mittel("staaten/CAUR")
-quote_verlauf <- function(start, name) {
-  data.frame(krise = name, jahre = 0:6,
-             preis = as.numeric(quote[as.character(start:(start + 6))]))
-}
-oben  <- "Change in house prices\nsince the start year (%)"
-unten <- "Unemployment rate (%)"
-beide <- rbind(
-  cbind(bild4, feld = oben),
-  cbind(rbind(quote_verlauf(1990, "from 1990"), quote_verlauf(2006, "from 2006"),
-              quote_verlauf(2019, "from 2019 (Covid)")), feld = unten))
-beide$feld <- factor(beide$feld, levels = c(oben, unten))
+start <- rep(c(1990, 2006, 2019), each = 7)
+bild4$quote <- as.numeric(quote[as.character(start + bild4$jahre)])
 
-ggplot(beide, aes(x = jahre, y = preis, colour = krise)) +
+ggplot(bild4, aes(x = jahre, y = preis, colour = krise)) +
+  geom_hline(yintercept = 0, linetype = "dashed") +
   geom_line(linewidth = 1) +
-  geom_hline(data = data.frame(feld = factor(oben, levels = c(oben, unten))),
-             aes(yintercept = 0), linetype = "dashed") +
-  facet_wrap(~ feld, ncol = 1, scales = "free_y", strip.position = "left") +
-  scale_x_continuous(breaks = 0:6) +
-  labs(title = "California: house prices and unemployment in three downturns",
-       x = "Years after the start year (1990, 2006 or 2019)", y = NULL, colour = NULL) +
-  theme(strip.placement = "outside")
-ggsave("bilder/4_california.png", width = 8, height = 7, dpi = 150, bg = "white")
+  geom_point(size = 2) +
+  geom_text(aes(label = paste0(round(quote), "%"),
+                hjust = ifelse(krise == "from 2019 (Covid)", 1.1, -0.1)),
+            colour = "black", size = 3.2, vjust = -0.6) +
+  facet_wrap(~ krise) +
+  scale_x_continuous(breaks = 0:6, expand = expansion(add = 0.9)) +
+  scale_y_continuous(expand = expansion(mult = c(0.05, 0.1))) +
+  labs(title = "California: house prices in three downturns",
+       subtitle = "Numbers on the points: unemployment rate in that year",
+       x = "Years after the start year",
+       y = "House price change since start year (%)") +
+  theme(legend.position = "none", panel.spacing = unit(1, "lines"))
+speichern("4_california")
 
 round(cor(bild3$arbeitslos, bild3$preis), 2)
 
